@@ -1,0 +1,9 @@
+{
+  "name": "CommerceGuard",
+  "slug": "commerceguard",
+  "version": "0.1.0",
+  "status": "alpha",
+  "description": "Offline-first toolkit for auditing Shopify product exports and configuration snapshots.",
+  "owner_github": "irfanullahsafi8888-hue",
+  "honesty_note": "This project is newly scaffolded; no adoption, downloads, contributors, or production usage are claimed."
+}
